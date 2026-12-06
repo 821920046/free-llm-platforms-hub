@@ -1,7 +1,7 @@
 {
   "source": "https://aihot.news/leaderboard",
-  "sourceUpdatedAt": "2026-12-06 02:06",
-  "fetchedAt": "2026-12-06T04:39:09+08:00",
+  "sourceUpdatedAt": "2026-12-06 14:07",
+  "fetchedAt": "2026-12-06T15:44:57+08:00",
   "evals": 43,
   "orgs": 12,
   "fxDate": "2026-12-04",
@@ -34,7 +34,7 @@
       "cache": 1.0,
       "in": 20.01,
       "out": 100.06,
-      "score": 78.1,
+      "score": 78.2,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
