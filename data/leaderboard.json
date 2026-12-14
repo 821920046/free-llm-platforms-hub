@@ -1,7 +1,7 @@
 {
   "source": "https://aihot.news/leaderboard",
-  "sourceUpdatedAt": "2026-12-13 14:16",
-  "fetchedAt": "2026-12-14T05:52:16+08:00",
+  "sourceUpdatedAt": "2026-12-14 20:05",
+  "fetchedAt": "2026-12-14T22:25:15+08:00",
   "evals": 39,
   "orgs": 12,
   "fxDate": "2026-12-11",
@@ -9,6 +9,22 @@
   "models": [
     {
       "rank": 1,
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "maker": "OpenAI",
+      "date": "2026-12-11",
+      "evals": 24,
+      "coverage": 73,
+      "cache": 2.67,
+      "in": 53.44,
+      "out": 267.22,
+      "score": 77.4,
+      "oss": false,
+      "tags": [],
+      "freeNote": "暂无直接免费额度，可看本站低价替代"
+    },
+    {
+      "rank": 2,
       "slug": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
       "maker": "Anthropic",
@@ -19,22 +35,6 @@
       "in": 53.44,
       "out": 267.22,
       "score": 76.9,
-      "oss": false,
-      "tags": [],
-      "freeNote": "暂无直接免费额度，可看本站低价替代"
-    },
-    {
-      "rank": 2,
-      "slug": "gpt-6-3-astra",
-      "name": "GPT-6.3 Astra",
-      "maker": "OpenAI",
-      "date": "2026-12-11",
-      "evals": 23,
-      "coverage": 69,
-      "cache": 2.67,
-      "in": 53.44,
-      "out": 267.22,
-      "score": 76.2,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -114,7 +114,7 @@
       "cache": 6.68,
       "in": 66.81,
       "out": 334.03,
-      "score": 72.1,
+      "score": 72.2,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -162,7 +162,7 @@
       "cache": 0.5,
       "in": 10.02,
       "out": 50.1,
-      "score": 71.3,
+      "score": 71.4,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -194,7 +194,7 @@
       "cache": 0.67,
       "in": 13.36,
       "out": 66.81,
-      "score": 70.9,
+      "score": 71.0,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -415,7 +415,7 @@
       "cache": 2.0,
       "in": 8.0,
       "out": 28.0,
-      "score": 65.9,
+      "score": 66.0,
       "oss": false,
       "tags": [
         "cn",
@@ -831,7 +831,7 @@
       "cache": 0.0668,
       "in": 0.67,
       "out": 3.34,
-      "score": 60.2,
+      "score": 60.3,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
