@@ -1,7 +1,7 @@
 {
   "source": "https://aihot.news/leaderboard",
-  "sourceUpdatedAt": "2026-12-24 14:05",
-  "fetchedAt": "2026-12-24T14:19:27+08:00",
+  "sourceUpdatedAt": "2026-12-24 20:05",
+  "fetchedAt": "2026-12-24T22:07:00+08:00",
   "evals": 42,
   "orgs": 13,
   "fxDate": "2026-12-23",
@@ -281,6 +281,24 @@
     },
     {
       "rank": 18,
+      "slug": "kimi-k-3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "maker": "Moonshot AI",
+      "date": "2026-12-21",
+      "evals": 11,
+      "coverage": 41,
+      "cache": 0.04,
+      "in": 2.0,
+      "out": 8.0,
+      "score": 69.4,
+      "oss": false,
+      "tags": [
+        "cn"
+      ],
+      "freeNote": "暂无直接免费额度，可看本站低价替代"
+    },
+    {
+      "rank": 19,
       "slug": "gpt-6-1-terra",
       "name": "GPT-6.1 Terra",
       "maker": "OpenAI",
@@ -293,24 +311,6 @@
       "score": 69.3,
       "oss": false,
       "tags": [],
-      "freeNote": "暂无直接免费额度，可看本站低价替代"
-    },
-    {
-      "rank": 19,
-      "slug": "kimi-k-3-2-flash",
-      "name": "Kimi K3.2 Flash",
-      "maker": "Moonshot AI",
-      "date": "2026-12-21",
-      "evals": 10,
-      "coverage": 37,
-      "cache": 0.04,
-      "in": 2.0,
-      "out": 8.0,
-      "score": 69.3,
-      "oss": false,
-      "tags": [
-        "cn"
-      ],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
     },
     {
