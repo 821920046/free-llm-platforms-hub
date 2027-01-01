@@ -1,7 +1,7 @@
 {
   "source": "https://aihot.news/leaderboard",
-  "sourceUpdatedAt": "2027-01-01 02:06",
-  "fetchedAt": "2027-01-01T03:57:17+08:00",
+  "sourceUpdatedAt": "2027-01-01 14:05",
+  "fetchedAt": "2027-01-01T15:09:07+08:00",
   "evals": 42,
   "orgs": 13,
   "fxDate": "2026-12-31",
@@ -18,7 +18,7 @@
       "cache": 1.33,
       "in": 26.67,
       "out": 133.33,
-      "score": 79.1,
+      "score": 79.2,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -34,7 +34,7 @@
       "cache": 2.67,
       "in": 53.33,
       "out": 266.66,
-      "score": 77.7,
+      "score": 77.8,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -50,7 +50,7 @@
       "cache": 1.33,
       "in": 53.33,
       "out": 266.66,
-      "score": 77.6,
+      "score": 77.7,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -66,7 +66,7 @@
       "cache": 1.0,
       "in": 20.0,
       "out": 100.0,
-      "score": 75.6,
+      "score": 75.7,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -82,7 +82,7 @@
       "cache": 0.67,
       "in": 13.33,
       "out": 66.67,
-      "score": 75.5,
+      "score": 75.6,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -130,7 +130,7 @@
       "cache": 0.5,
       "in": 10.0,
       "out": 50.0,
-      "score": 73.6,
+      "score": 73.7,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -297,6 +297,24 @@
     },
     {
       "rank": 19,
+      "slug": "kimi-k-3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "maker": "Moonshot AI",
+      "date": "2026-12-21",
+      "evals": 27,
+      "coverage": 81,
+      "cache": 0.04,
+      "in": 2.0,
+      "out": 8.0,
+      "score": 68.9,
+      "oss": false,
+      "tags": [
+        "cn"
+      ],
+      "freeNote": "暂无直接免费额度，可看本站低价替代"
+    },
+    {
+      "rank": 20,
       "slug": "deepseek-v-4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "maker": "DeepSeek",
@@ -316,7 +334,7 @@
       "freeNote": "DeepSeek 新用户赠金 / V4.1 Flash 空闲时段 ¥1 输入"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "slug": "claude-fable-5",
       "name": "Claude Fable 5",
       "maker": "Anthropic",
@@ -332,7 +350,7 @@
       "freeNote": "暂无直接免费额度，可看本站低价替代"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "slug": "kimi-k-3-1-pro",
       "name": "Kimi K3.1 Pro",
       "maker": "Moonshot AI",
@@ -347,24 +365,6 @@
       "tags": [
         "cn",
         "oss"
-      ],
-      "freeNote": "暂无直接免费额度，可看本站低价替代"
-    },
-    {
-      "rank": 22,
-      "slug": "kimi-k-3-2-flash",
-      "name": "Kimi K3.2 Flash",
-      "maker": "Moonshot AI",
-      "date": "2026-12-21",
-      "evals": 18,
-      "coverage": 58,
-      "cache": 0.04,
-      "in": 2.0,
-      "out": 8.0,
-      "score": 67.9,
-      "oss": false,
-      "tags": [
-        "cn"
       ],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
     },
@@ -449,7 +449,7 @@
       "cache": 0.17,
       "in": 1.4,
       "out": 4.0,
-      "score": 66.7,
+      "score": 66.8,
       "oss": true,
       "tags": [
         "oss",
@@ -484,7 +484,7 @@
       "cache": 0.0133,
       "in": 0.47,
       "out": 2.33,
-      "score": 66.3,
+      "score": 66.4,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -520,7 +520,7 @@
       "cache": 0.7,
       "in": 7.0,
       "out": 20.0,
-      "score": 66.0,
+      "score": 66.1,
       "oss": false,
       "tags": [
         "cn"
@@ -574,7 +574,7 @@
       "cache": 2.0,
       "in": 8.0,
       "out": 28.0,
-      "score": 65.2,
+      "score": 65.3,
       "oss": true,
       "tags": [
         "cn",
@@ -610,7 +610,7 @@
       "cache": 0.2,
       "in": 6.67,
       "out": 20.0,
-      "score": 64.8,
+      "score": 64.9,
       "oss": true,
       "tags": [
         "oss"
@@ -807,7 +807,7 @@
       "cache": 0.2,
       "in": 2.0,
       "out": 6.67,
-      "score": 63.2,
+      "score": 63.3,
       "oss": true,
       "tags": [
         "oss"
@@ -841,7 +841,7 @@
       "cache": 0.0,
       "in": 0.0,
       "out": 0.0,
-      "score": 63.1,
+      "score": 63.2,
       "oss": true,
       "tags": [
         "oss"
