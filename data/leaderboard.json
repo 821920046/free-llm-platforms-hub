@@ -1,7 +1,7 @@
 {
   "source": "https://aihot.news/leaderboard",
-  "sourceUpdatedAt": "2027-01-01 14:05",
-  "fetchedAt": "2027-01-01T15:09:07+08:00",
+  "sourceUpdatedAt": "2027-01-02 02:05",
+  "fetchedAt": "2027-01-02T03:58:25+08:00",
   "evals": 42,
   "orgs": 13,
   "fxDate": "2026-12-31",
@@ -98,7 +98,7 @@
       "cache": 1.33,
       "in": 26.67,
       "out": 133.33,
-      "score": 74.7,
+      "score": 74.8,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -178,7 +178,7 @@
       "cache": 0.67,
       "in": 13.33,
       "out": 66.67,
-      "score": 71.9,
+      "score": 72.0,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -201,22 +201,6 @@
     },
     {
       "rank": 13,
-      "slug": "gemini-4-hydrogen",
-      "name": "Gemini 4 Hydrogen",
-      "maker": "Google",
-      "date": "2026-11-12",
-      "evals": 30,
-      "coverage": 85,
-      "cache": 0.5,
-      "in": 10.0,
-      "out": 50.0,
-      "score": 71.7,
-      "oss": false,
-      "tags": [],
-      "freeNote": "暂无直接免费额度，可看本站低价替代"
-    },
-    {
-      "rank": 14,
       "slug": "gpt-6-2-sol",
       "name": "GPT-6.2 Sol",
       "maker": "OpenAI",
@@ -226,7 +210,23 @@
       "cache": 0.67,
       "in": 13.33,
       "out": 66.67,
-      "score": 71.7,
+      "score": 71.8,
+      "oss": false,
+      "tags": [],
+      "freeNote": "暂无直接免费额度，可看本站低价替代"
+    },
+    {
+      "rank": 14,
+      "slug": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "maker": "Google",
+      "date": "2026-11-12",
+      "evals": 30,
+      "coverage": 85,
+      "cache": 0.5,
+      "in": 10.0,
+      "out": 50.0,
+      "score": 71.8,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -258,7 +258,7 @@
       "cache": 1.33,
       "in": 26.67,
       "out": 133.33,
-      "score": 69.9,
+      "score": 70.0,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -440,25 +440,6 @@
     },
     {
       "rank": 27,
-      "slug": "mistral-5-flash",
-      "name": "Mistral 5 Flash",
-      "maker": "Mistral AI",
-      "date": "2026-12-17",
-      "evals": 27,
-      "coverage": 85,
-      "cache": 0.17,
-      "in": 1.4,
-      "out": 4.0,
-      "score": 66.8,
-      "oss": true,
-      "tags": [
-        "oss",
-        "free"
-      ],
-      "freeNote": "Mistral Free Tier（需在控制台申请）"
-    },
-    {
-      "rank": 28,
       "slug": "gpt-6-sol",
       "name": "GPT-6 Sol",
       "maker": "OpenAI",
@@ -474,6 +455,25 @@
       "freeNote": "暂无直接免费额度，可看本站低价替代"
     },
     {
+      "rank": 28,
+      "slug": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "maker": "Mistral AI",
+      "date": "2026-12-17",
+      "evals": 28,
+      "coverage": 89,
+      "cache": 0.17,
+      "in": 1.4,
+      "out": 4.0,
+      "score": 66.4,
+      "oss": true,
+      "tags": [
+        "oss",
+        "free"
+      ],
+      "freeNote": "Mistral Free Tier（需在控制台申请）"
+    },
+    {
       "rank": 29,
       "slug": "muse-ember-1-1",
       "name": "Muse Ember 1.1",
@@ -484,7 +484,7 @@
       "cache": 0.0133,
       "in": 0.47,
       "out": 2.33,
-      "score": 66.4,
+      "score": 66.3,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -574,7 +574,7 @@
       "cache": 2.0,
       "in": 8.0,
       "out": 28.0,
-      "score": 65.3,
+      "score": 65.2,
       "oss": true,
       "tags": [
         "cn",
@@ -610,7 +610,7 @@
       "cache": 0.2,
       "in": 6.67,
       "out": 20.0,
-      "score": 64.9,
+      "score": 64.8,
       "oss": true,
       "tags": [
         "oss"
@@ -628,7 +628,7 @@
       "cache": 0.0667,
       "in": 0.67,
       "out": 3.33,
-      "score": 64.6,
+      "score": 64.7,
       "oss": false,
       "tags": [],
       "freeNote": "暂无直接免费额度，可看本站低价替代"
@@ -728,22 +728,6 @@
     },
     {
       "rank": 43,
-      "slug": "gpt-5-5",
-      "name": "GPT-5.5",
-      "maker": "OpenAI",
-      "date": "2026-04-23",
-      "evals": 15,
-      "coverage": 46,
-      "cache": 3.33,
-      "in": 33.33,
-      "out": 200.0,
-      "score": 63.6,
-      "oss": false,
-      "tags": [],
-      "freeNote": "暂无直接免费额度，可看本站低价替代"
-    },
-    {
-      "rank": 44,
       "slug": "deepseek-v-4-1-flash",
       "name": "DeepSeek V4.1 Flash",
       "maker": "DeepSeek",
@@ -763,6 +747,22 @@
       "freeNote": "DeepSeek 新用户赠金 / V4.1 Flash 空闲时段 ¥1 输入"
     },
     {
+      "rank": 44,
+      "slug": "gpt-5-5",
+      "name": "GPT-5.5",
+      "maker": "OpenAI",
+      "date": "2026-04-23",
+      "evals": 15,
+      "coverage": 46,
+      "cache": 3.33,
+      "in": 33.33,
+      "out": 200.0,
+      "score": 63.5,
+      "oss": false,
+      "tags": [],
+      "freeNote": "暂无直接免费额度，可看本站低价替代"
+    },
+    {
       "rank": 45,
       "slug": "gemini-3-8-flash",
       "name": "Gemini 3.8 Flash",
@@ -773,7 +773,7 @@
       "cache": 1.0,
       "in": 10.0,
       "out": 50.0,
-      "score": 63.4,
+      "score": 63.3,
       "oss": false,
       "tags": [
         "free"
@@ -807,7 +807,7 @@
       "cache": 0.2,
       "in": 2.0,
       "out": 6.67,
-      "score": 63.3,
+      "score": 63.2,
       "oss": true,
       "tags": [
         "oss"
